@@ -129,6 +129,10 @@
     "basis": {
      "round": 7125,
      "number": "833"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -203,6 +207,10 @@
     "basis": {
      "round": 7125,
      "number": "833"
+    },
+    "outcome": {
+     "covered": 3,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -242,6 +250,10 @@
     "basis": {
      "round": 7125,
      "number": "833"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    }
   },
@@ -259,5 +271,60 @@
    "prediction": "073",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "115",
+  "date": "2026-12-01",
+  "mini_prize": 7200
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "15",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 2,
+  "digits": [
+   "1"
+  ],
+  "all3": false,
+  "label": "下2桁のうち十の位の「1」は候補にあったが、一の位の「5」が候補外だった【ダブル発生】",
+  "detail": {
+   "sum": 7,
+   "pattern": "ダブル",
+   "missed": [
+    "5"
+   ],
+   "mini_tickets": [
+    "00",
+    "01",
+    "02",
+    "06",
+    "10",
+    "11",
+    "12",
+    "16",
+    "20",
+    "21",
+    "22",
+    "26",
+    "60",
+    "61",
+    "62",
+    "66"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7126回は外れ。3AIの本命もいずれも不一致で、210通りからの単発抽選結果としては特筆すべき点はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7126回の結果を確認しました。今回の当選番号は15であり、選出した候補および各AIの本命とは一致しませんでした。本結果は210通りの組み合わせからランダムに生じた16%の事象であり、統計的必然に基づくものです。"
+  }
+ }
 }
