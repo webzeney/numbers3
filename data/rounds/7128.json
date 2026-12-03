@@ -124,6 +124,10 @@
     "basis": {
      "round": 7127,
      "number": "515"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -198,6 +202,10 @@
     "basis": {
      "round": 7127,
      "number": "515"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -237,6 +245,10 @@
     "basis": {
      "round": 7127,
      "number": "515"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    }
   },
@@ -254,5 +266,56 @@
    "prediction": "353",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "374",
+  "date": "2026-12-03",
+  "mini_prize": 10000
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "74",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 0,
+  "digits": [],
+  "all3": false,
+  "label": "下2桁「74」はどちらも候補外だった",
+  "detail": {
+   "sum": 14,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "3",
+    "4",
+    "7"
+   ],
+   "mini_tickets": [
+    "11",
+    "15",
+    "18",
+    "19",
+    "51",
+    "55",
+    "58",
+    "59",
+    "81",
+    "85",
+    "88",
+    "89",
+    "91",
+    "95",
+    "98",
+    "99"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7128回は外れ。3AIの本命(89・58・88)はいずれも実際の74とは一致せず、候補4数字も含まれていない。単一事象であり、確率的な偏りの根拠にはならない。"
+  }
+ }
 }

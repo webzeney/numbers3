@@ -1,12 +1,12 @@
 [
  {
-  "round": 7128,
-  "generated_at": "2026-12-02",
+  "round": 7129,
+  "generated_at": "2026-12-04",
   "candidates": [
-   "1",
+   "4",
    "5",
-   "8",
-   "9"
+   "6",
+   "8"
   ],
   "candidates_ten": null,
   "candidates_one": null,
@@ -17,6 +17,25 @@
   "cost": null,
   "prize": null,
   "profit": null
+ },
+ {
+  "round": 7128,
+  "generated_at": "2026-12-02",
+  "candidates": [
+   "1",
+   "5",
+   "8",
+   "9"
+  ],
+  "candidates_ten": null,
+  "candidates_one": null,
+  "result": "374",
+  "covered": 0,
+  "label": "下2桁「74」はどちらも候補外だった",
+  "mini_hit": false,
+  "cost": 3200,
+  "prize": 0,
+  "profit": -3200
  },
  {
   "round": 7127,
