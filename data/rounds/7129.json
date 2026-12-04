@@ -144,6 +144,10 @@
     "basis": {
      "round": 7128,
      "number": "374"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -218,6 +222,10 @@
     "basis": {
      "round": 7128,
      "number": "374"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -257,6 +265,10 @@
     "basis": {
      "round": 7128,
      "number": "374"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    }
   },
@@ -274,5 +286,60 @@
    "prediction": "885",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "434",
+  "date": "2026-12-04",
+  "mini_prize": 11900
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "34",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 2,
+  "digits": [
+   "4"
+  ],
+  "all3": false,
+  "label": "下2桁のうち一の位の「4」は候補にあったが、十の位の「3」が候補外だった【ダブル発生】",
+  "detail": {
+   "sum": 11,
+   "pattern": "ダブル",
+   "missed": [
+    "3"
+   ],
+   "mini_tickets": [
+    "44",
+    "45",
+    "46",
+    "48",
+    "54",
+    "55",
+    "56",
+    "58",
+    "64",
+    "65",
+    "66",
+    "68",
+    "84",
+    "85",
+    "86",
+    "88"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7129回は外れ。候補4数字自体には当選番号の34を構成する3,4が含まれていたが、宣言された本命34(ChatGPT)が的中しなかった点は、16通りの候補内選択も一様な試行であることを示しており、結果に特段の意味はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7129回の結果を確認しました。今回の抽選はミニの対象となる下2桁が34であり、提示した候補は的中しませんでした。この結果は16%程度の確率で発生する事象に過ぎず、選出方法の良し悪しとは無関係です。"
+  }
+ }
 }
