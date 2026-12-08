@@ -139,6 +139,10 @@
     "basis": {
      "round": 7129,
      "number": "434"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -213,6 +217,10 @@
     "basis": {
      "round": 7129,
      "number": "434"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -252,6 +260,10 @@
     "basis": {
      "round": 7129,
      "number": "434"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    }
   },
@@ -269,5 +281,56 @@
    "prediction": "216",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "183",
+  "date": "2026-12-07",
+  "mini_prize": 7500
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "83",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 0,
+  "digits": [],
+  "all3": false,
+  "label": "下2桁「83」はどちらも候補外だった",
+  "detail": {
+   "sum": 12,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "1",
+    "3",
+    "8"
+   ],
+   "mini_tickets": [
+    "22",
+    "24",
+    "25",
+    "29",
+    "42",
+    "44",
+    "45",
+    "49",
+    "52",
+    "54",
+    "55",
+    "59",
+    "92",
+    "94",
+    "95",
+    "99"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7130回は外れ。候補4数字はいずれも当選番号83の構成要素に含まれず、3社の本命もすべて外れている。16通り中の1事象が外れただけで、特筆すべき点はない。"
+  }
+ }
 }
