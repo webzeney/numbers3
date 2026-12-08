@@ -154,6 +154,10 @@
     "basis": {
      "round": 7130,
      "number": "183"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -228,6 +232,10 @@
     "basis": {
      "round": 7130,
      "number": "183"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -267,6 +275,10 @@
     "basis": {
      "round": 7130,
      "number": "183"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    }
   },
@@ -284,5 +296,61 @@
    "prediction": "478",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "153",
+  "date": "2026-12-08",
+  "mini_prize": 7200
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "53",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 1,
+  "digits": [
+   "1"
+  ],
+  "all3": false,
+  "label": "下2桁「53」はどちらも候補外だった",
+  "detail": {
+   "sum": 9,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "3",
+    "5"
+   ],
+   "mini_tickets": [
+    "11",
+    "14",
+    "18",
+    "19",
+    "41",
+    "44",
+    "48",
+    "49",
+    "81",
+    "84",
+    "88",
+    "89",
+    "91",
+    "94",
+    "98",
+    "99"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7131回は3AIとも外れ。下2桁「53」は候補4数字(1,4,8,9)に含まれない組み合わせであり、210通り中の一事象として起きたに過ぎない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7131回の抽選が終了しました。当選番号の下2桁53に対し、各AIの予測はいずれも一致せず外れとなりました。これは確率的に想定される結果の一つであり、選定手法の優劣を示すものではありません。"
+  }
+ }
 }
