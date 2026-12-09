@@ -139,6 +139,10 @@
     "basis": {
      "round": 7131,
      "number": "153"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -213,6 +217,10 @@
     "basis": {
      "round": 7131,
      "number": "153"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -252,6 +260,10 @@
     "basis": {
      "round": 7131,
      "number": "153"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    }
   },
@@ -269,5 +281,56 @@
    "prediction": "579",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "763",
+  "date": "2026-12-09",
+  "mini_prize": 10400
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "63",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 0,
+  "digits": [],
+  "all3": false,
+  "label": "下2桁「63」はどちらも候補外だった",
+  "detail": {
+   "sum": 16,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "3",
+    "6",
+    "7"
+   ],
+   "mini_tickets": [
+    "11",
+    "14",
+    "18",
+    "19",
+    "41",
+    "44",
+    "48",
+    "49",
+    "81",
+    "84",
+    "88",
+    "89",
+    "91",
+    "94",
+    "98",
+    "99"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7132回は外れ。3AIの本命(80・48・88)も下2桁63とは一致せず、210通りからの一様抽選という前提に照らせば想定内の結果であり、特筆すべき点はない。"
+  }
+ }
 }
