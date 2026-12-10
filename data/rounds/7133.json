@@ -149,6 +149,10 @@
     "basis": {
      "round": 7132,
      "number": "763"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -223,6 +227,10 @@
     "basis": {
      "round": 7132,
      "number": "763"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -262,6 +270,10 @@
     "basis": {
      "round": 7132,
      "number": "763"
+    },
+    "outcome": {
+     "covered": 3,
+     "straight_hit": false
     }
    }
   },
@@ -279,5 +291,54 @@
    "prediction": "450",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "888",
+  "date": "2026-12-10",
+  "mini_prize": 6000
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "88",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 0,
+  "digits": [],
+  "all3": false,
+  "label": "下2桁「88」はどちらも候補外だった【トリプル発生】",
+  "detail": {
+   "sum": 24,
+   "pattern": "トリプル",
+   "missed": [
+    "8"
+   ],
+   "mini_tickets": [
+    "22",
+    "23",
+    "27",
+    "29",
+    "32",
+    "33",
+    "37",
+    "39",
+    "72",
+    "73",
+    "77",
+    "79",
+    "92",
+    "93",
+    "97",
+    "99"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7133回は候補4数字・本命3者ともに外れ。210通りからの単発抽選であり、この結果自体に特筆すべき傾向はない。"
+  }
+ }
 }
