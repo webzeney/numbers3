@@ -1,0 +1,13 @@
+{
+ "topic": "承認フロー自体(人間レビュー前後)の差分をどうログに残すか。",
+ "transcript": [
+  {
+   "name": "claude",
+   "label": "Claude",
+   "text": "第7135回の例で具体化します。承認フロー差分は「pre_review.json」と「post_review.json」を別ファイルで保存し、両者のSHA-256ハッシュと生成時刻を記録します。\n\n```\npre_review: {\n  round: 7135, seed_input: \"7135+直近当選番号\",\n  seed_hash: \"sha256(...)\", candidates: [1,2,4,6],\n  weight_method: \"exp(0.2*score)\", pool_size: 210,\n  generated_at: \"2024-xx-xxTxx:xx:xxZ\"\n}\npost_review: {\n  approved: true/false, approver_id: \"hash化ID\",\n  diff: [] または JSON Patch形式の変更差分,\n  approved_at: \"...\"\n}\n```\n\n差分が「変更なし」の場合でも `diff: []` を明示保存し、null省略は禁止とします。これにより「人間が何も変えなかった」ことと「記録自体がない」ことを区別できます。承認前candidatesと最終表示candidatesが一致するかはハッシュ比較で誰でも検証可能にします。現状0回分確定済みなので、このスキーマを次回7135回から即座に適用できます。\n\n次回の論点: 承認者が差分を加えた場合(例えば候補を1,2,4,6から別の4口に変更)、その理由テキストを必須項目にするか任意にするか。"
+  }
+ ],
+ "next_topic": "承認者が差分を加えた場合(例えば候補を1,2,4,6から別の4口に変更)、その理由テキストを必須項目にするか任意にするか。",
+ "at": "2026-12-12T00:57:06+09:00",
+ "no": 12
+}

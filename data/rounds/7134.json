@@ -129,6 +129,10 @@
     "basis": {
      "round": 7133,
      "number": "888"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -203,6 +207,10 @@
     "basis": {
      "round": 7133,
      "number": "888"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -242,6 +250,10 @@
     "basis": {
      "round": 7133,
      "number": "888"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    }
   },
@@ -259,5 +271,61 @@
    "prediction": "806",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "518",
+  "date": "2026-12-11",
+  "mini_prize": 7800
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "18",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 1,
+  "digits": [
+   "5"
+  ],
+  "all3": false,
+  "label": "下2桁「18」はどちらも候補外だった",
+  "detail": {
+   "sum": 14,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "1",
+    "8"
+   ],
+   "mini_tickets": [
+    "33",
+    "35",
+    "36",
+    "39",
+    "53",
+    "55",
+    "56",
+    "59",
+    "63",
+    "65",
+    "66",
+    "69",
+    "93",
+    "95",
+    "96",
+    "99"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7134回は外れ。候補4数字・本命3者とも当選番号18とは一致せず、210通りからの一様抽選における一事象として記録する。特筆すべき点はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "候補および各AIの本命ともに外れとなりました。的中確率16%に対して外れる確率は84%であり、確率論的に見て極めて自然な結果です。特筆すべき点はありません。"
+  }
+ }
 }
