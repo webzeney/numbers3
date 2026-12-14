@@ -144,6 +144,10 @@
     "basis": {
      "round": 7134,
      "number": "518"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -218,6 +222,10 @@
     "basis": {
      "round": 7134,
      "number": "518"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -257,6 +265,10 @@
     "basis": {
      "round": 7134,
      "number": "518"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    }
   },
@@ -274,5 +286,61 @@
    "prediction": "027",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "568",
+  "date": "2026-12-14",
+  "mini_prize": 9700
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "68",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 1,
+  "digits": [
+   "6"
+  ],
+  "all3": false,
+  "label": "下2桁のうち十の位の「6」は候補にあったが、一の位の「8」が候補外だった",
+  "detail": {
+   "sum": 19,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "5",
+    "8"
+   ],
+   "mini_tickets": [
+    "11",
+    "12",
+    "14",
+    "16",
+    "21",
+    "22",
+    "24",
+    "26",
+    "41",
+    "42",
+    "44",
+    "46",
+    "61",
+    "62",
+    "64",
+    "66"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7135回は外れ。候補4数字・本命3件いずれも的中せず、下2桁68は候補外でした。210通りからの一様抽選である以上、これは単なる結果であり、特筆すべき点はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7135回の抽選において、ミニの対象となる下2桁は68でした。全210通りに対して今回の結果は確率的に生じた事象であり、各AIの予測結果と照らし合わせても、選出の妥当性について特筆すべき点はありません。"
+  }
+ }
 }
