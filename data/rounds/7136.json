@@ -134,6 +134,10 @@
     "basis": {
      "round": 7135,
      "number": "568"
+    },
+    "outcome": {
+     "covered": 3,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -208,6 +212,10 @@
     "basis": {
      "round": 7135,
      "number": "568"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -247,6 +255,10 @@
     "basis": {
      "round": 7135,
      "number": "568"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    }
   },
@@ -264,5 +276,59 @@
    "prediction": "188",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "606",
+  "date": "2026-12-15",
+  "mini_prize": 7800
+ },
+ "outcome": {
+  "mini_hit": true,
+  "last2": "06",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 3,
+  "digits": [
+   "0",
+   "6"
+  ],
+  "all3": true,
+  "label": "下2桁「06」は候補16通りの中にあった（ミニ的中）【ダブル発生】",
+  "detail": {
+   "sum": 12,
+   "pattern": "ダブル",
+   "missed": [],
+   "mini_tickets": [
+    "00",
+    "02",
+    "06",
+    "08",
+    "20",
+    "22",
+    "26",
+    "28",
+    "60",
+    "62",
+    "66",
+    "68",
+    "80",
+    "82",
+    "86",
+    "88"
+   ]
+  },
+  "prize": 7800,
+  "profit": 4600
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7136回はミニ的中。ただし3AIの本命(03/46/00)はいずれも外れており、候補4数字からの16通り中の的中は確率的事象として解釈すべきで、本命判定の優劣を示すものではない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7136回の結果を確認しました。今回のミニ的中は確率的な事象の一環であり、選出ロジックの有効性を示すものではありません。通算回数における一事例として記録します。"
+  }
+ }
 }

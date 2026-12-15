@@ -1,12 +1,12 @@
 [
  {
-  "round": 7136,
+  "round": 7137,
   "generated_at": "2026-12-15",
   "candidates": [
    "0",
-   "2",
+   "5",
    "6",
-   "8"
+   "7"
   ],
   "candidates_ten": null,
   "candidates_one": null,
@@ -17,6 +17,25 @@
   "cost": null,
   "prize": null,
   "profit": null
+ },
+ {
+  "round": 7136,
+  "generated_at": "2026-12-15",
+  "candidates": [
+   "0",
+   "2",
+   "6",
+   "8"
+  ],
+  "candidates_ten": null,
+  "candidates_one": null,
+  "result": "606",
+  "covered": 3,
+  "label": "下2桁「06」は候補16通りの中にあった（ミニ的中）【ダブル発生】",
+  "mini_hit": true,
+  "cost": 3200,
+  "prize": 7800,
+  "profit": 4600
  },
  {
   "round": 7135,
