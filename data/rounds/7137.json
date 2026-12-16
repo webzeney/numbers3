@@ -144,6 +144,10 @@
     "basis": {
      "round": 7136,
      "number": "606"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -218,6 +222,10 @@
     "basis": {
      "round": 7136,
      "number": "606"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -257,6 +265,10 @@
     "basis": {
      "round": 7136,
      "number": "606"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    }
   },
@@ -274,5 +286,60 @@
    "prediction": "571",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "183",
+  "date": "2026-12-16",
+  "mini_prize": 8400
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "83",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 0,
+  "digits": [],
+  "all3": false,
+  "label": "下2桁「83」はどちらも候補外だった",
+  "detail": {
+   "sum": 12,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "1",
+    "3",
+    "8"
+   ],
+   "mini_tickets": [
+    "00",
+    "05",
+    "06",
+    "07",
+    "50",
+    "55",
+    "56",
+    "57",
+    "60",
+    "65",
+    "66",
+    "67",
+    "70",
+    "75",
+    "76",
+    "77"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7137回は候補・本命とも外れ。16通り中の抽選であり、3者の本命がいずれも外れる確率も相応にある範囲の事象で、特筆すべき点はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7137回の抽選が終了しました。当選番号と候補数字、および各AIの本命に一致はありませんでした。本結果は210通りの中から一様に選ばれる事象の一環であり、確率的な変動の範囲内です。"
+  }
+ }
 }
