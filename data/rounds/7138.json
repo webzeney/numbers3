@@ -134,6 +134,10 @@
     "basis": {
      "round": 7137,
      "number": "183"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -208,6 +212,10 @@
     "basis": {
      "round": 7137,
      "number": "183"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -247,6 +255,10 @@
     "basis": {
      "round": 7137,
      "number": "183"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    }
   },
@@ -264,5 +276,60 @@
    "prediction": "145",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "019",
+  "date": "2026-12-17",
+  "mini_prize": 9500
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "19",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 0,
+  "digits": [],
+  "all3": false,
+  "label": "下2桁「19」はどちらも候補外だった",
+  "detail": {
+   "sum": 10,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "0",
+    "1",
+    "9"
+   ],
+   "mini_tickets": [
+    "22",
+    "23",
+    "25",
+    "27",
+    "32",
+    "33",
+    "35",
+    "37",
+    "52",
+    "53",
+    "55",
+    "57",
+    "72",
+    "73",
+    "75",
+    "77"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7138回は外れ。候補4数字から作る16通りの買い目はいずれも当選番号19を含まず、3者の本命も外れており、特筆すべき点はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7138回の結果は外れでした。ナンバーズ3ミニは各数字が均等に出現する確率的な事象であり、今回の結果は数ある組み合わせの中の一つが出現したという事実に過ぎません。"
+  }
+ }
 }
