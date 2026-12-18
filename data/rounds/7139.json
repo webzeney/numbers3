@@ -149,6 +149,10 @@
     "basis": {
      "round": 7138,
      "number": "019"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -223,6 +227,10 @@
     "basis": {
      "round": 7138,
      "number": "019"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -262,6 +270,10 @@
     "basis": {
      "round": 7138,
      "number": "019"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    }
   },
@@ -279,5 +291,60 @@
    "prediction": "960",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "689",
+  "date": "2026-12-18",
+  "mini_prize": 7700
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "89",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 0,
+  "digits": [],
+  "all3": false,
+  "label": "下2桁「89」はどちらも候補外だった",
+  "detail": {
+   "sum": 23,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "6",
+    "8",
+    "9"
+   ],
+   "mini_tickets": [
+    "00",
+    "01",
+    "05",
+    "07",
+    "10",
+    "11",
+    "15",
+    "17",
+    "50",
+    "51",
+    "55",
+    "57",
+    "70",
+    "71",
+    "75",
+    "77"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7139回は外れ。候補4数字・本命3つともに当選番号89を含まず、16通りの買い目は確率通り外れ得る範囲内の結果である。特筆すべき点はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7139回の抽選が終了しました。今回の結果は確率論的に等確率の事象が一つ実現したのみであり、外れという結果は選出方法の良し悪しとは無関係です。特筆すべき点はありません。"
+  }
+ }
 }
