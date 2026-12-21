@@ -144,6 +144,10 @@
     "basis": {
      "round": 7139,
      "number": "689"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -218,6 +222,10 @@
     "basis": {
      "round": 7139,
      "number": "689"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -257,6 +265,10 @@
     "basis": {
      "round": 7139,
      "number": "689"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    }
   },
@@ -274,5 +286,61 @@
    "prediction": "861",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "892",
+  "date": "2026-12-21",
+  "mini_prize": 10800
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "92",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 1,
+  "digits": [
+   "9"
+  ],
+  "all3": false,
+  "label": "下2桁のうち十の位の「9」は候補にあったが、一の位の「2」が候補外だった",
+  "detail": {
+   "sum": 19,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "2",
+    "8"
+   ],
+   "mini_tickets": [
+    "11",
+    "16",
+    "17",
+    "19",
+    "61",
+    "66",
+    "67",
+    "69",
+    "71",
+    "76",
+    "77",
+    "79",
+    "91",
+    "96",
+    "97",
+    "99"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7140回は外れ。3AIの本命(08/40/77)もいずれも当選番号92とは一致せず、特筆すべき点はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7140回の抽選において、ミニの対象となる下2桁は92でした。当選確率は1/100の事象であり、今回の外れは確率論的な一結果に過ぎません。"
+  }
+ }
 }
