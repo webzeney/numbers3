@@ -154,6 +154,10 @@
     "basis": {
      "round": 7140,
      "number": "892"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -228,6 +232,10 @@
     "basis": {
      "round": 7140,
      "number": "892"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -267,6 +275,10 @@
     "basis": {
      "round": 7140,
      "number": "892"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    }
   },
@@ -284,5 +296,61 @@
    "prediction": "549",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "370",
+  "date": "2026-12-22",
+  "mini_prize": 11900
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "70",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 2,
+  "digits": [
+   "3",
+   "7"
+  ],
+  "all3": false,
+  "label": "下2桁のうち十の位の「7」は候補にあったが、一の位の「0」が候補外だった",
+  "detail": {
+   "sum": 10,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "0"
+   ],
+   "mini_tickets": [
+    "33",
+    "34",
+    "37",
+    "39",
+    "43",
+    "44",
+    "47",
+    "49",
+    "73",
+    "74",
+    "77",
+    "79",
+    "93",
+    "94",
+    "97",
+    "99"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7141回は外れ。候補4数字から作る16通りの買い目は全組み合わせ210通り中の一部に過ぎず、外れは単に16/210という確率的事象が起きたに過ぎない。特筆すべき点はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7141回の抽選が終了しました。今回の結果は確率的に起こりうる事象の一つであり、各AIの予測結果と照らしても特筆すべき点はない。"
+  }
+ }
 }
