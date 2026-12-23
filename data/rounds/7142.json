@@ -144,6 +144,10 @@
     "basis": {
      "round": 7141,
      "number": "370"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -218,6 +222,10 @@
     "basis": {
      "round": 7141,
      "number": "370"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -257,6 +265,10 @@
     "basis": {
      "round": 7141,
      "number": "370"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    }
   },
@@ -274,5 +286,59 @@
    "prediction": "112",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "669",
+  "date": "2026-12-23",
+  "mini_prize": 9800
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "69",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 0,
+  "digits": [],
+  "all3": false,
+  "label": "下2桁「69」はどちらも候補外だった【ダブル発生】",
+  "detail": {
+   "sum": 21,
+   "pattern": "ダブル",
+   "missed": [
+    "6",
+    "9"
+   ],
+   "mini_tickets": [
+    "22",
+    "24",
+    "25",
+    "27",
+    "42",
+    "44",
+    "45",
+    "47",
+    "52",
+    "54",
+    "55",
+    "57",
+    "72",
+    "74",
+    "75",
+    "77"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7142回は候補4数字・本命3点とも当選番号69を含まず外れ。16通り構成で的中確率は約16%であり、今回外れたこと自体は単なる一事象として受け止めるべきで、特筆すべき点はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7142回の抽選が終了しました。当選番号と各AIの本命は一致せず、確率約6％の事象が発生した結果となります。特筆すべき点はありません。"
+  }
+ }
 }
