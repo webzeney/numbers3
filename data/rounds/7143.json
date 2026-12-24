@@ -139,6 +139,10 @@
     "basis": {
      "round": 7142,
      "number": "669"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -213,6 +217,10 @@
     "basis": {
      "round": 7142,
      "number": "669"
+    },
+    "outcome": {
+     "covered": 0,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -252,6 +260,10 @@
     "basis": {
      "round": 7142,
      "number": "669"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    }
   },
@@ -269,5 +281,60 @@
    "prediction": "154",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "039",
+  "date": "2026-12-24",
+  "mini_prize": 6600
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "39",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 0,
+  "digits": [],
+  "all3": false,
+  "label": "下2桁「39」はどちらも候補外だった",
+  "detail": {
+   "sum": 12,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "0",
+    "3",
+    "9"
+   ],
+   "mini_tickets": [
+    "11",
+    "12",
+    "15",
+    "18",
+    "21",
+    "22",
+    "25",
+    "28",
+    "51",
+    "52",
+    "55",
+    "58",
+    "81",
+    "82",
+    "85",
+    "88"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7143回は外れ。3AIの本命(70・41・00)もいずれも的中せず、下2桁39とは無関係な結果。16通り中に正解が含まれない事象で、確率16%の的中機会を逃した一例として記録するのみ。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7143回の抽選において、ミニの対象となる下2桁は39でした。候補の選出は一様な確率分布に基づいており、今回の外れは統計的に起こりうる事象の一つです。"
+  }
+ }
 }
