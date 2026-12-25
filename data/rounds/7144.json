@@ -139,6 +139,10 @@
     "basis": {
      "round": 7143,
      "number": "039"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    },
    "claude": {
@@ -213,6 +217,10 @@
     "basis": {
      "round": 7143,
      "number": "039"
+    },
+    "outcome": {
+     "covered": 2,
+     "straight_hit": false
     }
    },
    "gemini": {
@@ -252,6 +260,10 @@
     "basis": {
      "round": 7143,
      "number": "039"
+    },
+    "outcome": {
+     "covered": 1,
+     "straight_hit": false
     }
    }
   },
@@ -269,5 +281,61 @@
    "prediction": "455",
    "formula": "百=(前回の百の位×3+回号) mod 10 / 十=(×7) / 一=(×9)"
   }
- ]
+ ],
+ "result": {
+  "number": "526",
+  "date": "2026-12-25",
+  "mini_prize": 7500
+ },
+ "outcome": {
+  "mini_hit": false,
+  "last2": "26",
+  "pos_mode": false,
+  "tickets": 16,
+  "cost": 3200,
+  "covered": 1,
+  "digits": [
+   "5"
+  ],
+  "all3": false,
+  "label": "下2桁「26」はどちらも候補外だった",
+  "detail": {
+   "sum": 13,
+   "pattern": "3桁すべて異なる",
+   "missed": [
+    "2",
+    "6"
+   ],
+   "mini_tickets": [
+    "00",
+    "03",
+    "05",
+    "07",
+    "30",
+    "33",
+    "35",
+    "37",
+    "50",
+    "53",
+    "55",
+    "57",
+    "70",
+    "73",
+    "75",
+    "77"
+   ]
+  },
+  "prize": 0,
+  "profit": -3200
+ },
+ "ai_comments": {
+  "claude": {
+   "label": "Claude",
+   "text": "第7144回は候補4数字にも3AIの本命にも該当なしの外れ。210通り中16通りという的中確率16%の試行が外れただけで、特筆すべき点はない。"
+  },
+  "gemini": {
+   "label": "Gemini",
+   "text": "第7144回の抽選の結果、当選番号の下2桁は26でした。本件は全210通りの中から等確率で選出された組み合わせの一つが外れたという事実に過ぎず、確率論の範疇を超える特筆すべき点はありません。"
+  }
+ }
 }
